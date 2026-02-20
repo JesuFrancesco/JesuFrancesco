@@ -2,7 +2,7 @@
 
 ### About me
 - System engineering student in my tenth semester.
-- 21 years old | 🇵🇪
+- 22 years old | 🇵🇪
 
 ### Languages
 - ES
