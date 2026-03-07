@@ -1,7 +1,8 @@
 ## hi 👋
 
 ### About me
-- System engineering student in my tenth semester.
+- Junior software engineer
+- System engineering graduate
 - 22 years old | 🇵🇪
 
 ### Languages
