@@ -21,7 +21,7 @@
 <a href="https://github.com/search?q=user%3AJesuFrancesco+language%3ATypeScript"><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff"></a>
 <a href="https://github.com/search?q=user%3AJesuFrancesco+language%3AHTML"><img alt="HTML" src="https://img.shields.io/badge/HTML-%23E34F26.svg?logo=html5&logoColor=white"></a>
 <a href="https://github.com/search?q=user%3AJesuFrancesco+language%3ACSS"><img alt="CSS" src="https://img.shields.io/badge/CSS-639?logo=css&logoColor=fff"></a>
-<a href="https://github.com/search?q=user%3AJesuFrancesco+language%3ASQL"><img alt="SQL" src="https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=fff"></a>
+<a href="https://github.com/search?q=user%3AJesuFrancesco+language%3ASQL"><img alt="SQL" src="https://custom-icon-badges.demolab.com/badge/SQL-4479A1?logo=sql&logoColor=white"></a>
 <a href="https://github.com/search?q=user%3AJesuFrancesco+language%3ARust"><img alt="Rust" src="https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=fff"></a>
 <a href="https://github.com/search?q=user%3AJesuFrancesco+language%3ABash"><img alt="Bash" src="https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=fff"></a>
 </p>
@@ -72,6 +72,8 @@
 <a href="#"><img alt="Postgres" src="https://img.shields.io/badge/Postgres-%23316192.svg?logo=postgresql&logoColor=white"></a>
 <a href="#"><img alt="Oracle" src="https://custom-icon-badges.demolab.com/badge/Oracle-F80000?logo=oracle&logoColor=fff"></a>
 <a href="#"><img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=fff"></a>
+<a href="#"><img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-47A248?logo=MongoDB&logoColor=fff"></a>
+<a href="#"><img alt="DynamoDB" src="https://custom-icon-badges.demolab.com/badge/DynamoDB-3E4FD3?logo=dynamo-db"></a>
 <a href="#"><img alt="OpenSearch" src="https://img.shields.io/badge/OpenSearch-005EB8?logo=opensearch&logoColor=fff"></a>
 <a href="#"><img alt="Neo4j" src="https://img.shields.io/badge/Neo4j-008CC1?logo=neo4j&logoColor=white"></a>
 </p>
